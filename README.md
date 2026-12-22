@@ -15,3 +15,6 @@ PTB-XL v1.0.3, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by
 2. Wagner, P., Strodthoff, N., Bousseljot, R.-D., Kreiseler, D., Lunze, F.I., Samek, W., Schaeffter, T. (2020). PTB-XL: A Large Publicly Available ECG Dataset. Scientific Data. https://doi.org/10.1038/s41597-020-0495-6
 
 3. Pollard, T., Moody, B. E., Lehman, L., Gow, B., Fernandes, C., Xie, C., Johnson, A., Mark, R. G., & Heldt, T. (2026). PhysioNet as a global platform for biomedical research. Nature Health. https://doi.org/10.1038/s44360-026-00096-z
+
+
+Class weighting left AUROC nearly unchanged (0.783 vs 0.778) but raised F1 substantially for minority classes.
